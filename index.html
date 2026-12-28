@@ -6206,4 +6206,6 @@ const RULE=[
 {const B=$('#rulepick'),pick=v=>{$('#rulelist').innerHTML=RULE.filter(l=>!v||l[0]==v).map(([n,t,L])=>`<h3>محاضرة ${LN[n]}: <span class="lt iso">${t}</span></h3><div class="tw"><table class="rl"><tr><th>Name</th><th>Rule</th></tr>${L.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table></div>`).join('');$$('button',B).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l==v))};
  B.innerHTML=[[0,'كل المحاضرات'],...RULE.map(l=>[l[0],'محاضرة '+LN[l[0]]])].map(b=>`<button class="btn" data-l="${b[0]}">${b[1]}</button>`).join('');$$('button',B).forEach(b=>b.onclick=()=>pick(+b.dataset.l));pick(0);
  $('#rulejump').onclick=()=>scrollTo({top:$('#rulesec').getBoundingClientRect().top+scrollY-66,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
-</script></body></html>
+</script>
+<script data-goatcounter="https://abdo2382.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
